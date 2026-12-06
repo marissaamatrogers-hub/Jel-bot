@@ -1,0 +1,90 @@
+[
+  {
+    "jel": "deek",
+    "english": [
+      "young",
+      "sapling",
+      "youth"
+    ],
+    "pos": "adj",
+    "meaning": "Young, sapling (inferred from deek-beeko).",
+    "from": "UESP (inferred)"
+  },
+  {
+    "jel": "sei",
+    "english": [
+      "rite",
+      "ritual"
+    ],
+    "pos": "noun",
+    "meaning": "Possibly rite or ritual (from Chukka-Sei, Vastei-Sei).",
+    "from": "UESP (inferred)"
+  },
+  {
+    "jel": "Vastei-Sei",
+    "english": [
+      "ritual of change"
+    ],
+    "pos": "noun",
+    "meaning": "Ritual of Change.",
+    "from": "UESP (inferred)"
+  },
+  {
+    "jel": "xulunaht",
+    "english": [
+      "killing",
+      "massacre",
+      "slaughter"
+    ],
+    "pos": "noun",
+    "meaning": "Possibly killing or massacre (from xul).",
+    "from": "UESP (inferred)"
+  },
+  {
+    "jel": "thux",
+    "english": [],
+    "pos": "noun",
+    "meaning": "Snake (inferred from kajthux).",
+    "from": "UESP (inferred)"
+  },
+  {
+    "jel": "kajthux",
+    "english": [
+      "giant snake"
+    ],
+    "pos": "noun",
+    "meaning": "Giant snake (kaj + thux).",
+    "from": "UESP (inferred)"
+  },
+  {
+    "jel": "leel",
+    "english": [
+      "tribe",
+      "people",
+      "clan"
+    ],
+    "pos": "noun",
+    "meaning": "Tribe or people (inferred from tribe names like Su-Zahleel).",
+    "from": "UESP (inferred)"
+  },
+  {
+    "jel": "ruheeva",
+    "english": [
+      "hello",
+      "greetings",
+      "welcome"
+    ],
+    "pos": "other",
+    "meaning": "A greeting for strangers.",
+    "from": "Fun Translations"
+  },
+  {
+    "jel": "waxhuthi",
+    "english": [
+      "damn"
+    ],
+    "pos": "other",
+    "meaning": "Damn! (vulgar exclamation).",
+    "from": "Fun Translations"
+  }
+]

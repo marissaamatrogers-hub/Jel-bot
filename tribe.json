@@ -1,0 +1,842 @@
+[
+  {
+    "jel": "Raj-Kaal",
+    "english": [
+      "war chief",
+      "war-chief",
+      "warchief"
+    ],
+    "pos": "noun",
+    "meaning": "War-chief of the Xal-Xeetch, earned through the Rite of Strength."
+  },
+  {
+    "jel": "Raj-Deelith",
+    "english": [
+      "commanders"
+    ],
+    "pos": "noun",
+    "meaning": "The two commanders who serve under the Raj-Kaal."
+  },
+  {
+    "jel": "uxith-beekos",
+    "english": [
+      "nest-friends"
+    ],
+    "pos": "noun",
+    "meaning": "Nest-friends; bonded mates."
+  },
+  {
+    "jel": "sa",
+    "english": [
+      "I",
+      "me",
+      "my",
+      "mine",
+      "myself"
+    ],
+    "pos": "other",
+    "meaning": "I, me.",
+    "origin": "From the canon first-person ending -sa"
+  },
+  {
+    "jel": "thei",
+    "english": [
+      "you",
+      "your",
+      "yours",
+      "yourself"
+    ],
+    "pos": "other",
+    "meaning": "You."
+  },
+  {
+    "jel": "saleel",
+    "english": [
+      "we",
+      "us",
+      "our",
+      "ours",
+      "ourselves"
+    ],
+    "pos": "other",
+    "meaning": "We, us.",
+    "origin": "sa (I) + leel (people)"
+  },
+  {
+    "jel": "hesh",
+    "english": [
+      "he",
+      "she",
+      "they",
+      "him",
+      "her",
+      "them",
+      "his",
+      "hers",
+      "their",
+      "theirs"
+    ],
+    "pos": "other",
+    "meaning": "He, she, they. Jel doesn't mark gender."
+  },
+  {
+    "jel": "uxith-leel",
+    "english": [
+      "family",
+      "kin",
+      "clan-kin"
+    ],
+    "pos": "noun",
+    "meaning": "Family; those who share a nest.",
+    "origin": "uxith (nest) + leel (people)"
+  },
+  {
+    "jel": "thtima",
+    "english": [
+      "mother",
+      "mom"
+    ],
+    "pos": "noun",
+    "meaning": "Mother; egg-bearer.",
+    "origin": "From thtithil (egg)"
+  },
+  {
+    "jel": "thtika",
+    "english": [
+      "father",
+      "dad"
+    ],
+    "pos": "noun",
+    "meaning": "Father; egg-guardian.",
+    "origin": "From thtithil (egg)"
+  },
+  {
+    "jel": "deekthil",
+    "english": [
+      "hatchling",
+      "child",
+      "baby",
+      "kid"
+    ],
+    "pos": "noun",
+    "meaning": "Hatchling, child.",
+    "origin": "deek (young) + thtithil (egg)"
+  },
+  {
+    "jel": "saxh",
+    "english": [
+      "root",
+      "roots"
+    ],
+    "pos": "noun",
+    "meaning": "Root.",
+    "origin": "From Saxhleel, 'people of the Root'"
+  },
+  {
+    "jel": "meeth",
+    "english": [
+      "water"
+    ],
+    "pos": "noun",
+    "meaning": "Water."
+  },
+  {
+    "jel": "meeth-bak",
+    "english": [
+      "marsh",
+      "swamp",
+      "bog"
+    ],
+    "pos": "noun",
+    "meaning": "Marsh, swamp.",
+    "origin": "meeth (water) + bak (pit)"
+  },
+  {
+    "jel": "jaxh",
+    "english": [
+      "tree",
+      "trees"
+    ],
+    "pos": "noun",
+    "meaning": "An ordinary tree (the sacred trees are the Hist)."
+  },
+  {
+    "jel": "o-vakka",
+    "english": [
+      "night",
+      "tonight"
+    ],
+    "pos": "noun",
+    "meaning": "Night.",
+    "origin": "o- (not) + vakka (sun)"
+  },
+  {
+    "jel": "vakkath",
+    "english": [
+      "day",
+      "daytime",
+      "today"
+    ],
+    "pos": "noun",
+    "meaning": "Day; the time of the sun.",
+    "origin": "From vakka (sun)"
+  },
+  {
+    "jel": "o-vakka-bok",
+    "english": [
+      "moon",
+      "moons"
+    ],
+    "pos": "noun",
+    "meaning": "The moon; the bowl of night.",
+    "origin": "Modeled on canon vakka-bok (bowl of the sun)"
+  },
+  {
+    "jel": "teesh",
+    "english": [
+      "rain"
+    ],
+    "pos": "noun",
+    "meaning": "Rain."
+  },
+  {
+    "jel": "kreex",
+    "english": [
+      "fire",
+      "flame"
+    ],
+    "pos": "noun",
+    "meaning": "Fire."
+  },
+  {
+    "jel": "ajeel",
+    "english": [
+      "food",
+      "meal"
+    ],
+    "pos": "noun",
+    "meaning": "Food, a meal.",
+    "origin": "From ajum (serving tray)"
+  },
+  {
+    "jel": "tsonaxi",
+    "english": [
+      "fish"
+    ],
+    "pos": "noun",
+    "meaning": "Fish; 'little swimmer'.",
+    "origin": "From tsona (swim)"
+  },
+  {
+    "jel": "jeekul",
+    "english": [
+      "path",
+      "road",
+      "way",
+      "trail"
+    ],
+    "pos": "noun",
+    "meaning": "Path, road."
+  },
+  {
+    "jel": "xal-jeekul",
+    "english": [
+      "pilgrimage",
+      "sacred path"
+    ],
+    "pos": "noun",
+    "meaning": "Pilgrimage; the sacred path.",
+    "origin": "xal (sacred) + jeekul (path)"
+  },
+  {
+    "jel": "xhith",
+    "english": [
+      "spirit",
+      "soul"
+    ],
+    "pos": "noun",
+    "meaning": "Spirit, soul."
+  },
+  {
+    "jel": "heeksh",
+    "english": [
+      "heart"
+    ],
+    "pos": "noun",
+    "meaning": "Heart."
+  },
+  {
+    "jel": "rekka",
+    "english": [
+      "blood"
+    ],
+    "pos": "noun",
+    "meaning": "Blood."
+  },
+  {
+    "jel": "sheth",
+    "english": [
+      "scale",
+      "scales"
+    ],
+    "pos": "noun",
+    "meaning": "Scales."
+  },
+  {
+    "jel": "thul",
+    "english": [
+      "tail"
+    ],
+    "pos": "noun",
+    "meaning": "Tail."
+  },
+  {
+    "jel": "o-greel",
+    "english": [
+      "peace"
+    ],
+    "pos": "noun",
+    "meaning": "Peace.",
+    "origin": "o- (not) + greel (enemy)"
+  },
+  {
+    "jel": "o-nalpa",
+    "english": [
+      "good",
+      "fine"
+    ],
+    "pos": "adj",
+    "meaning": "Good.",
+    "origin": "o- (not) + nalpa (bad)"
+  },
+  {
+    "jel": "seeva",
+    "english": [
+      "beautiful",
+      "pretty",
+      "lovely",
+      "graceful"
+    ],
+    "pos": "adj",
+    "meaning": "Beautiful, graceful."
+  },
+  {
+    "jel": "deeku",
+    "english": [
+      "small",
+      "little",
+      "tiny"
+    ],
+    "pos": "adj",
+    "meaning": "Small.",
+    "origin": "From deek (young, sapling)"
+  },
+  {
+    "jel": "rax",
+    "english": [
+      "strong",
+      "strength"
+    ],
+    "pos": "adj",
+    "meaning": "Strong."
+  },
+  {
+    "jel": "kaatha",
+    "english": [
+      "brave",
+      "courage",
+      "bold"
+    ],
+    "pos": "adj",
+    "meaning": "Brave.",
+    "origin": "From kaal (war captain)"
+  },
+  {
+    "jel": "tseel",
+    "english": [
+      "go",
+      "going",
+      "leave"
+    ],
+    "pos": "verb",
+    "meaning": "To go."
+  },
+  {
+    "jel": "neeka",
+    "english": [
+      "come",
+      "coming",
+      "arrive"
+    ],
+    "pos": "verb",
+    "meaning": "To come."
+  },
+  {
+    "jel": "xeeva",
+    "english": [
+      "see",
+      "look",
+      "watch"
+    ],
+    "pos": "verb",
+    "meaning": "To see."
+  },
+  {
+    "jel": "jeleeth",
+    "english": [
+      "speak",
+      "talk",
+      "say"
+    ],
+    "pos": "verb",
+    "meaning": "To speak.",
+    "origin": "From Jel (the language)"
+  },
+  {
+    "jel": "theesh",
+    "english": [
+      "hear",
+      "listen"
+    ],
+    "pos": "verb",
+    "meaning": "To hear."
+  },
+  {
+    "jel": "hukka",
+    "english": [
+      "eat",
+      "eating"
+    ],
+    "pos": "verb",
+    "meaning": "To eat."
+  },
+  {
+    "jel": "meetha",
+    "english": [
+      "drink",
+      "drinking"
+    ],
+    "pos": "verb",
+    "meaning": "To drink.",
+    "origin": "From meeth (water)"
+  },
+  {
+    "jel": "uxeel",
+    "english": [
+      "sleep",
+      "rest"
+    ],
+    "pos": "verb",
+    "meaning": "To sleep, rest.",
+    "origin": "From uxith (nest, bed)"
+  },
+  {
+    "jel": "kaalu",
+    "english": [
+      "fight",
+      "battle"
+    ],
+    "pos": "verb",
+    "meaning": "To fight.",
+    "origin": "From kaal (war captain)"
+  },
+  {
+    "jel": "xakk",
+    "english": [
+      "hunt",
+      "hunting"
+    ],
+    "pos": "verb",
+    "meaning": "To hunt."
+  },
+  {
+    "jel": "beekul",
+    "english": [
+      "help",
+      "aid"
+    ],
+    "pos": "verb",
+    "meaning": "To help.",
+    "origin": "From beeko (friend)"
+  },
+  {
+    "jel": "theela",
+    "english": [
+      "know",
+      "understand"
+    ],
+    "pos": "verb",
+    "meaning": "To know."
+  },
+  {
+    "jel": "hajeel",
+    "english": [
+      "protect",
+      "guard",
+      "shelter"
+    ],
+    "pos": "verb",
+    "meaning": "To protect, shelter.",
+    "origin": "From haj (hide)"
+  },
+  {
+    "jel": "uvaseel",
+    "english": [
+      "grow",
+      "become",
+      "growing"
+    ],
+    "pos": "verb",
+    "meaning": "To grow, become.",
+    "origin": "From uvas-, which UESP notes as 'becoming'"
+  },
+  {
+    "jel": "eeleth",
+    "english": [
+      "love",
+      "loving"
+    ],
+    "pos": "verb",
+    "meaning": "To love (any kind of love, not only romantic)."
+  },
+  {
+    "jel": "oxhu",
+    "english": [
+      "no",
+      "nope"
+    ],
+    "pos": "other",
+    "meaning": "No.",
+    "origin": "o- (not) + xhu (yes)"
+  },
+  {
+    "jel": "xhu-beeko",
+    "english": [
+      "thank you",
+      "thanks"
+    ],
+    "pos": "other",
+    "meaning": "Thank you; literally 'yes, friend'.",
+    "origin": "xhu (yes) + beeko (friend)"
+  },
+  {
+    "jel": "nalpeesh",
+    "english": [
+      "sorry",
+      "apologies"
+    ],
+    "pos": "other",
+    "meaning": "Sorry.",
+    "origin": "From nalpa (bad)"
+  },
+  {
+    "jel": "tsona-xal",
+    "english": [
+      "goodbye",
+      "farewell",
+      "bye"
+    ],
+    "pos": "other",
+    "meaning": "Goodbye; 'swim sacred'.",
+    "origin": "tsona (swim) + xal (sacred)"
+  },
+  {
+    "jel": "eesheh",
+    "english": [
+      "please"
+    ],
+    "pos": "other",
+    "meaning": "Please."
+  },
+  {
+    "jel": "keh",
+    "english": [
+      "what"
+    ],
+    "pos": "other",
+    "meaning": "What?"
+  },
+  {
+    "jel": "keh-tum",
+    "english": [
+      "where"
+    ],
+    "pos": "other",
+    "meaning": "Where? Literally 'what house?'",
+    "origin": "keh + tum (house)"
+  },
+  {
+    "jel": "keh-leel",
+    "english": [
+      "who"
+    ],
+    "pos": "other",
+    "meaning": "Who? Literally 'what people?'",
+    "origin": "keh + leel (people)"
+  },
+  {
+    "jel": "keh-xeech",
+    "english": [
+      "why"
+    ],
+    "pos": "other",
+    "meaning": "Why? Literally 'what seed?'",
+    "origin": "keh + xeech (seed, beginning)"
+  },
+  {
+    "jel": "ei",
+    "english": [
+      "and"
+    ],
+    "pos": "other",
+    "meaning": "And."
+  },
+  {
+    "jel": "nu",
+    "english": [
+      "to",
+      "toward",
+      "towards"
+    ],
+    "pos": "other",
+    "meaning": "To, toward."
+  },
+  {
+    "jel": "ith",
+    "english": [
+      "in",
+      "inside",
+      "at",
+      "within"
+    ],
+    "pos": "other",
+    "meaning": "In, at."
+  },
+  {
+    "jel": "leeth",
+    "english": [
+      "with"
+    ],
+    "pos": "other",
+    "meaning": "With."
+  },
+  {
+    "jel": "vos",
+    "english": [
+      "from"
+    ],
+    "pos": "other",
+    "meaning": "From."
+  },
+  {
+    "jel": "heem",
+    "english": [
+      "for"
+    ],
+    "pos": "other",
+    "meaning": "For."
+  },
+  {
+    "jel": "ta",
+    "english": [
+      "this",
+      "that"
+    ],
+    "pos": "other",
+    "meaning": "This, that."
+  },
+  {
+    "jel": "ta-tum",
+    "english": [
+      "here"
+    ],
+    "pos": "other",
+    "meaning": "Here; literally 'this house'.",
+    "origin": "ta (this) + tum (house)"
+  },
+  {
+    "jel": "vakka-neeka",
+    "english": [
+      "east"
+    ],
+    "pos": "other",
+    "meaning": "East; where the sun comes.",
+    "origin": "vakka (sun) + neeka (come)"
+  },
+  {
+    "jel": "vakka-tseel",
+    "english": [
+      "west"
+    ],
+    "pos": "other",
+    "meaning": "West; where the sun goes.",
+    "origin": "vakka (sun) + tseel (go)"
+  },
+  {
+    "jel": "ojel-nu",
+    "english": [
+      "north"
+    ],
+    "pos": "other",
+    "meaning": "North; toward the outsiders' lands.",
+    "origin": "ojel (outsider) + nu (toward). The ojel lands lie north of Black Marsh"
+  },
+  {
+    "jel": "meeth-nu",
+    "english": [
+      "south"
+    ],
+    "pos": "other",
+    "meaning": "South; toward the great water.",
+    "origin": "meeth (water) + nu (toward). Black Marsh's south edge meets the sea"
+  },
+  {
+    "jel": "vakka-nu",
+    "english": [
+      "up",
+      "upward"
+    ],
+    "pos": "other",
+    "meaning": "Up; toward the sun.",
+    "origin": "vakka (sun) + nu (toward)"
+  },
+  {
+    "jel": "bak-nu",
+    "english": [
+      "down",
+      "downward"
+    ],
+    "pos": "other",
+    "meaning": "Down; toward the pit.",
+    "origin": "bak (pit) + nu (toward)"
+  },
+  {
+    "jel": "vakka-ith",
+    "english": [
+      "above",
+      "over"
+    ],
+    "pos": "other",
+    "meaning": "Above.",
+    "origin": "vakka (sun) + ith (at)"
+  },
+  {
+    "jel": "bak-ith",
+    "english": [
+      "below",
+      "under",
+      "beneath"
+    ],
+    "pos": "other",
+    "meaning": "Below, under.",
+    "origin": "bak (pit) + ith (at)"
+  },
+  {
+    "jel": "heeksh-ith",
+    "english": [
+      "left"
+    ],
+    "pos": "other",
+    "meaning": "Left; the heart side.",
+    "origin": "heeksh (heart) + ith (at)"
+  },
+  {
+    "jel": "tsojei-ith",
+    "english": [
+      "right"
+    ],
+    "pos": "other",
+    "meaning": "Right; the weapon side.",
+    "origin": "tsojei (Argonian war club) + ith (at)"
+  },
+  {
+    "jel": "jeek",
+    "english": [
+      "forward",
+      "ahead",
+      "onward"
+    ],
+    "pos": "other",
+    "meaning": "Forward, ahead.",
+    "origin": "From jeekul (path)"
+  },
+  {
+    "jel": "thul-ith",
+    "english": [
+      "behind",
+      "back",
+      "backward"
+    ],
+    "pos": "other",
+    "meaning": "Behind; at the tail.",
+    "origin": "thul (tail) + ith (at)"
+  },
+  {
+    "jel": "deeku-jeekul",
+    "english": [
+      "near",
+      "close",
+      "nearby"
+    ],
+    "pos": "other",
+    "meaning": "Near; a small path away.",
+    "origin": "deeku (small) + jeekul (path)"
+  },
+  {
+    "jel": "krona-jeekul",
+    "english": [
+      "far",
+      "distant",
+      "far away"
+    ],
+    "pos": "other",
+    "meaning": "Far; a big path away.",
+    "origin": "krona (big) + jeekul (path)"
+  },
+  {
+    "jel": "o-ta-tum",
+    "english": [
+      "there"
+    ],
+    "pos": "other",
+    "meaning": "There; not this house.",
+    "origin": "o- (not) + ta-tum (here)"
+  },
+  {
+    "jel": "o-ith",
+    "english": [
+      "outside",
+      "out"
+    ],
+    "pos": "other",
+    "meaning": "Outside.",
+    "origin": "o- (not) + ith (in)"
+  },
+  {
+    "jel": "meeth-neeka",
+    "english": [
+      "upstream"
+    ],
+    "pos": "other",
+    "meaning": "Upstream; where the water comes from.",
+    "origin": "meeth (water) + neeka (come)"
+  },
+  {
+    "jel": "meeth-tseel",
+    "english": [
+      "downstream"
+    ],
+    "pos": "other",
+    "meaning": "Downstream; where the water goes.",
+    "origin": "meeth (water) + tseel (go)"
+  },
+  {
+    "jel": "keh-jeekul",
+    "english": [
+      "which way"
+    ],
+    "pos": "other",
+    "meaning": "Which way? Literally 'what path?'",
+    "origin": "keh (what) + jeekul (path)"
+  }
+]
