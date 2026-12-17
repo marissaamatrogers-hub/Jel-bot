@@ -11,7 +11,10 @@ import json
 import re
 from pathlib import Path
 
+# Word files live in words/, or right next to this file if there's no words/ folder.
 WORDS_DIR = Path(__file__).parent / "words"
+if not WORDS_DIR.is_dir():
+    WORDS_DIR = Path(__file__).parent
 CANON_FILE = WORDS_DIR / "canon.json"
 TRIBE_FILE = WORDS_DIR / "tribe.json"
 FAN_FILE = WORDS_DIR / "fan.json"
